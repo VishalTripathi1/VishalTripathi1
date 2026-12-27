@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 align="center">Vishal Ranjan Tripathi</h1>
 
 <p align="center">
@@ -49,3 +50,14 @@ A full-stack research project that serves a PyTorch model through a web app.
 ---
 
 <p align="center"><i>Make it correct. Make it clear. Then make it fast.</i></p>
+=======
+<p align="center"><img src="assets/header.svg" width="100%" alt="Vishal Ranjan Tripathi: software engineer working with Java, Spring Boot and full-stack systems"></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/vishaltripathi1/">LinkedIn</a> · <a href="https://dev.to/vishaltripathi1">DEV</a></p>
+
+<a href="https://github.com/VishalTripathi1/SettleCraft"><img src="assets/settlecraft.svg" width="100%" alt="SettleCraft: simulated payments platform with a double-entry ledger, idempotent transfers and risk review"></a>
+
+<a href="https://github.com/VishalTripathi1/Chime"><img src="assets/chime.svg" width="100%" alt="Chime: Android messaging app with a Spring Boot backend, real-time chat and offline sync"></a>
+
+<p align="center"><code>Java</code> <code>Spring Boot</code> <code>Kotlin</code> <code>TypeScript</code> <code>React</code> <code>PostgreSQL</code></p>
+>>>>>>> 81573e8 (Projects)
