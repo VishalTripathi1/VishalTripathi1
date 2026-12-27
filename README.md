@@ -77,13 +77,14 @@ Contributed to open-source projects, with a pull request successfully merged.
 
 Interested in fixing real-world bugs, improving existing codebases, and collaborating with developer communities.
 
-### CURRENT FOCUS
+### ENGINEERING EXPERTISE
 
-- Advanced Java and Spring Boot
-- Data Structures & Algorithms
-- System Design and Distributed Systems
-- Scalable backend architecture
-- Meaningful open-source contributions
+- Backend development with Java and Spring Boot
+- Full-stack application development with React and Node.js
+- Data Structures & Algorithms and object-oriented programming
+- REST API design, database design, and application architecture
+- Distributed systems concepts, reliability, and concurrency
+- Automated testing, Docker, and CI/CD
 
 ---
 
