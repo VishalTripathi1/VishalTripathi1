@@ -4,4 +4,4 @@
 
 <a href="https://github.com/VishalTripathi1/Chime"><img src="assets/chime.svg" width="100%" alt="Chime: Android messaging app with a Spring Boot backend, real-time chat and offline sync"></a>
 
-<p align="center"><a href="https://www.linkedin.com/in/vishaltripathi1/">LinkedIn</a> · <a href="https://dev.to/vishaltripathi1">DEV</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/vishaltripathi1/">LinkedIn</a></p>
