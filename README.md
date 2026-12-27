@@ -24,7 +24,7 @@ Interested in scalable architectures, distributed systems, system design, and AI
 
 **Backend:** Spring Boot · Node.js · Fastify · FastAPI · REST APIs · Socket.IO
 
-**Databases:** PostgreSQL · Redis 
+**Databases:** PostgreSQL · Redis · Prisma ORM · Neon · Relational Databases 
 
 **AI / ML:** PyTorch · OpenAI API · Gemini API · Generative AI Integration
 
