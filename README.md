@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="mailto:vishalranjantripathi0@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/vishaltripathi1/">LinkedIn</a> ·
-  <a href="https://github.com/VishalTripathi1">GitHub</a>
+  <a href="https://www.linkedin.com/in/vishaltripathi1/">LinkedIn</a> 
 </p>
 
 ---
