@@ -1,39 +1,93 @@
-<h1 align="center">Vishal Ranjan Tripathi</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=C9A86A&center=true&vCenter=true&width=600&lines=Backend+%26+Full-Stack+Engineer;Java+%2B+Spring+Boot;Real-time+and+distributed+systems" alt="Backend and full-stack engineer. Java and Spring Boot. Real-time and distributed systems."/>
+  <img src="terminal.svg" width="100%" alt="Vishal Tripathi — Software Engineer"/>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,ts,react,nextjs,nodejs,fastapi,postgres,redis,docker&perline=11" width="90%" alt="Java, Spring, Kotlin, TypeScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Redis, Docker"/>
+  <a href="mailto:vishalranjantripathi0@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/vishaltripathi1/">LinkedIn</a> ·
+  <a href="https://github.com/VishalTripathi1">GitHub</a>
 </p>
 
-<br>
+---
 
-<div align="center">
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3><a href="https://github.com/VishalTripathi1/SettleCraft">SettleCraft</a></h3>
-      Payments on a<br>double-entry ledger
-    </td>
-    <td width="33%" align="center">
-      <h3><a href="https://github.com/VishalTripathi1/Chime">Chime</a></h3>
-      Real-time messaging<br>for Android
-    </td>
-    <td width="33%" align="center">
-      <h3><a href="https://github.com/VishalTripathi1/Dispatchwright">DispatchWright</a></h3>
-      Live fleet dispatch<br>and tracking
-    </td>
-  </tr>
-</table>
-</div>
+### ABOUT
+
+Software Engineer focused on backend engineering, full-stack development, and building practical software applications.
+
+Interested in scalable architectures, distributed systems, system design, and AI-powered applications.
+
+### TECHNICAL SKILLS
+
+**Languages:** Java · JavaScript · TypeScript · Python · SQL
+
+**Frontend:** React.js · Next.js · HTML · CSS · Tailwind CSS
+
+**Backend:** Spring Boot · Node.js · Fastify · FastAPI · REST APIs · Socket.IO
+
+**Databases:** PostgreSQL · Redis · Neon · Relational Database Design
+
+**AI / ML:** PyTorch · OpenAI API · Gemini API · Generative AI Integration
+
+**Cloud & DevOps:** Docker · Git · GitHub · Cloudflare Pages · Render · CI/CD
+
+**Testing & Tools:** Vitest · JUnit · Mockito · ESLint · Postman · Maven · Gradle
+
+**Core CS:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks · System Design · Distributed Systems
+
+### SELECTED PROJECTS
+
+**SettleCraft**
+
+Fintech application focused on transaction management and reliable financial workflows.
+
+- Double-entry ledger concepts
+- OTP-based authentication
+- Transaction reversal workflows
+- Payment consistency and reliability
+
+[Explore SettleCraft →](https://github.com/VishalTripathi1/SettleCraft)
+
+**Chime**
+
+Android messaging application built with Kotlin and Jetpack Compose, powered by a Spring Boot backend.
+
+- Private and group messaging using WebSockets
+- Message delivery and read receipts, typing indicators, and online status
+- Voice messages and file sharing
+- Local message persistence and synchronization
+- JWT-based authentication and Firebase push notifications
+
+[Explore Chime →](https://github.com/VishalTripathi1/Chime)
+
+**DispatchWright**
+
+Real-time dispatch and fleet management system designed to coordinate large-scale simulated agent networks.
+
+- Real-time GPS ingestion using WebSockets and Redis Streams
+- Intelligent dispatch ranking using ETA, location freshness, skills, and capacity
+- Multi-instance backend with Redis and PostgreSQL
+- Durable trip history, idempotency, and concurrency-safe assignments
+- Load testing, failure recovery, and operational monitoring
+
+[Explore DispatchWright →](https://github.com/VishalTripathi1/Dispatchwright)
+
+### OPEN SOURCE
+
+Contributed to open-source projects, with a pull request successfully merged.
+
+Interested in fixing real-world bugs, improving existing codebases, and collaborating with developer communities.
+
+### ENGINEERING EXPERTISE
+
+- Backend development with Java and Spring Boot
+- Full-stack application development with React and Node.js
+- Data Structures & Algorithms and object-oriented programming
+- REST API design, database design, and application architecture
+- Distributed systems concepts, reliability, and concurrency
+- Automated testing, Docker, and CI/CD
+
+---
 
 <p align="center">
-  Open source: two merged pull requests to <a href="https://github.com/Siddardha-CH/spring-check">spring-check</a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/vishaltripathi1/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:vishalranjantripathi0@gmail.com">Email</a>
+  <sub>Building. Learning. Contributing.</sub>
 </p>
